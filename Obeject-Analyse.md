@@ -3,7 +3,7 @@ Object Analysis#
 1. Start menu --> "Welcome to Foodie, create an account or log in."
 2. User --> A specific individual using the system.
 3. Login information --> Username, Password --> Saves the address along with the user.
-4. Main menu --> All options (restaurant list, category list, food list, drink list, and dessert list). Based on the different options, the user accesses 5. the corresponding functions.
+4. Menu Options --> All options (restaurant list, category list, food list, drink list, and dessert list). Based on the different options, the user accesses 5. the corresponding functions.
 6. Restaurant
 7. Category
 8. Food
