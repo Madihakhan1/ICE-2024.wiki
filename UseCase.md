@@ -2,7 +2,7 @@ UseCase#
 
 
 1. Brugeren åbner applikationen og log ind eller opretter en ny bruger fra startmenuen.
-Rainy day: fejl ved enten log ind eller oprettelse, bruger indtaster nogle forkerte taster.
+ Rainy day: fejl ved enten log ind eller oprettelse, bruger indtaster nogle forkerte taster.
 
 2. Efter vellykket login navigerer brugeren til hovedmenuen.
 Rainy day: Brugeren har indtastet nogle forkerte log ind oplysninger, og skal taste dem igen.
